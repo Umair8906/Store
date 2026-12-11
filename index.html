@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090b18"><title>UMAIR APK STORE</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+  <script defer src="firebase-config.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">U</span><span>UMAIR <b>APK STORE</b></span></a><nav><a href="#apps">Explore</a><a href="#categories">Categories</a><a class="admin-link" href="admin.html">Admin</a></nav></header>
+<main>
+  <section class="hero">
+    <div class="hero-copy"><span class="eyebrow">ANDROID APPS • GAMES • TOOLS</span><h1>Discover your next<br><span>favorite app.</span></h1><p>Explore apps and games in one clean, fast and mobile-friendly store.</p>
+      <a class="button primary" href="#apps">Explore apps <span>↗</span></a>
+    </div>
+    <div class="hero-art"><div class="orb"></div><div class="phone"><div class="phone-top"></div><div class="app-symbol">✦</div><strong>APK<br>UNIVERSE</strong><small>Discover • Download</small><div class="phone-dots">● ● ●</div></div><div class="float-chip chip-one">✧ New releases</div><div class="float-chip chip-two">◈ Curated apps</div></div>
+  </section>
+  <section class="stats"><div><strong>Explore</strong><span>Android apps</span></div><div><strong>Fast</strong><span>Direct download links</span></div><div><strong>Free</strong><span>Guest browsing</span></div></section>
+  <section id="categories" class="section"><div class="section-head"><div><span class="eyebrow">BROWSE YOUR WAY</span><h2>Categories</h2></div></div><div id="category-list" class="category-list"><button class="category active" data-category="All">✦ All apps</button><button class="category" data-category="Tools">⚙ Tools</button><button class="category" data-category="Games">🎮 Games</button><button class="category" data-category="Social">◎ Social</button><button class="category" data-category="Entertainment">▶ Entertainment</button></div></section>
+  <section id="apps" class="section"><div class="section-head"><div><span class="eyebrow">THE COLLECTION</span><h2>Explore apps</h2><p class="muted">Find something useful for your Android device.</p></div><div class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Search apps..." aria-label="Search apps"></div></div><div id="app-grid" class="app-grid"><div class="loading">Loading the collection…</div></div></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">U</span><span>UMAIR <b>APK STORE</b></span></a><span>Download responsibly. Respect app developers.</span><span>© <span id="year"></span> UMAIR APK STORE</span></footer>
+<div id="detail-modal" class="modal hidden" role="dialog" aria-modal="true"><div class="modal-card"><button id="close-modal" class="close" aria-label="Close">×</button><div id="modal-content"></div></div></div>
+<div id="toast" class="toast"></div>
+</body></html>
